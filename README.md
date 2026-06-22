@@ -29,4 +29,4 @@ Analyzed 10K+ e-commerce transactions to identify profit leakages, customer risk
 - Dataset
 
 ## 🚀 Outcome
-Provided actionable recommendations to improve profitability and reduce loss exposure.
+Delivered an end-to-end business intelligence solution that transformed 10K+ transaction records into actionable profitability insights. Identified loss-making products, underperforming regions, and customer risk patterns, while quantifying the relationship between discounts and profit margins. The resulting recommendations provide a framework for increasing profitability, reducing revenue leakage, and improving strategic decision-making through data-driven performance monitoring.
